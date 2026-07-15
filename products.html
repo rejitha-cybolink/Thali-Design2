@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/logo-oval.png">
+  <title>Our Collection | THALIS Tablewares</title>
+  <meta name="description" content="Explore our three eco-friendly product lines: Paddy Husk Plates, Rice Bran Cutlery, and Rice Drinking Straws. Certified, compostable, and bulk-ready.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER START -->
+  <header class="custom-header">
+    <div class="container-xl px-4">
+      <nav class="navbar navbar-expand-md navbar-light py-3">
+        <a class="navbar-brand p-0 logo-container" href="index.html" id="header-logo">
+          <div class="logo-circle">
+            <span>T</span>
+          </div>
+          <div class="logo-text">
+            <div class="logo-title">THALIS</div>
+            <div class="logo-subtitle">Tablewares</div>
+          </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#thalisNav" aria-controls="thalisNav" aria-expanded="false" aria-label="Toggle navigation" id="btn-nav-toggle">
+          <span class="toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="thalisNav">
+          <div class="navbar-nav custom-nav align-items-md-center gap-md-4 py-3 py-md-0">
+            <a class="nav-link" href="index.html" id="nav-home">Home</a>
+            <a class="nav-link" href="about.html" id="nav-about">About</a>
+            <a class="nav-link" href="products.html" id="nav-products">Products</a>
+            <a class="nav-link" href="blog.html" id="nav-blog">Blog</a>
+            <a class="nav-link" href="contact.html" id="nav-contact">Contact</a>
+            <a class="btn-premium btn-premium-primary ms-md-3 mt-3 mt-md-0 d-inline-block" href="contact.html" id="nav-btn-quote">REQUEST A QUOTE</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- HEADER END -->
+
+  <main>
+    <!-- Products Hero -->
+    <section class="page-hero bg-dark-green text-center" id="products-hero">
+      <div class="container-xl px-4">
+        <div class="text-uppercase letter-spacing-lg text-gold mb-3 font-sans" style="font-size: 12px; font-weight: 500;">The Collection</div>
+        <h1 class="font-serif text-white fw-semibold mb-3 page-hero-title">Tableware, engineered from residue.</h1>
+        <p class="mx-auto mb-0" style="max-width: 620px; color: var(--color-text-light); font-size: 16px; line-height: 1.8;">
+          Three product lines today, more in development &mdash; every piece certified, compostable and built for volume.
+        </p>
+      </div>
+    </section>
+
+    <!-- Products Showcase — WordPress: archive / CPT loop template -->
+    <section class="products-showcase" id="products-list">
+      <div class="container-xl px-4">
+        <div class="products-showcase-intro">
+          <div>
+            <div class="text-uppercase letter-spacing-lg text-gold mb-2 font-sans" style="font-size: 12px; font-weight: 500;">Choose Your Line</div>
+            <h2 class="font-serif text-dark-green fw-semibold mb-0" style="font-size: 36px; line-height: 1.2;">Three materials, one purpose.</h2>
+          </div>
+          <p class="products-showcase-lede mb-0">
+            Each line is moulded for HORECA service &mdash; plates, cutlery and straws that perform on the table, then return to the earth.
+          </p>
+        </div>
+
+        <!--
+          WordPress loop mapping:
+          .products-loop          → while ( have_posts() ) wrapper
+          article.product-card    → the_post() item
+          .product-card--olive|forest → ACF / term meta "card_tone"
+          .product-card-material  → custom field or product category
+          .product-card-title     → the_title()
+          .product-card-excerpt   → the_excerpt()
+          .product-card-meta      → custom field "specs"
+          href / img              → the_permalink() / the_post_thumbnail()
+        -->
+        <div class="products-loop">
+
+          <article class="product-card product-card--olive reveal-on-scroll">
+            <a href="product-plates.html" class="product-card-link-wrap" id="card-plates">
+              <div class="product-card-media">
+                <img src="assets/plate-v2.png" alt="Paddy husk plates">
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-material">Rice Paddy Husk</div>
+                <h3 class="product-card-title">Paddy Husk Plates</h3>
+                <p class="product-card-excerpt">
+                  Round plates in 6&ndash;12 inch sizes, moulded from rice paddy husk. Microwave friendly and home compostable in 30 days.
+                </p>
+                <div class="product-card-meta">6&ndash;12 inch &middot; Microwave friendly &middot; 30-day compostable</div>
+                <span class="product-card-cta">View full details &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card product-card--forest reveal-on-scroll">
+            <a href="product-cutlery.html" class="product-card-link-wrap" id="card-cutlery">
+              <div class="product-card-media">
+                <img src="assets/cutlery-v2.png" alt="Rice bran cutlery">
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-material">Rice Bran &amp; Bioplastic</div>
+                <h3 class="product-card-title">Fork, Knife, Spoon &amp; Spork</h3>
+                <p class="product-card-excerpt">
+                  Sturdy, sleek cutlery in 7&ndash;9 inch sizes. Built for HORECA and airline service, industrially compostable.
+                </p>
+                <div class="product-card-meta">7&ndash;9 inch &middot; &lt; 10 gms &middot; Industrially compostable</div>
+                <span class="product-card-cta">View full details &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card product-card--olive reveal-on-scroll">
+            <a href="product-straws.html" class="product-card-link-wrap" id="card-straws">
+              <div class="product-card-media">
+                <img src="assets/straws-v2.png" alt="Rice drinking straws">
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-material">Rice Flour &middot; Corn &middot; Tapioca</div>
+                <h3 class="product-card-title">Rice Drinking Straws</h3>
+                <p class="product-card-excerpt">
+                  Thin, cocktail, standard and jumbo sizes in multicolour &mdash; certified by Government of India, TUV, EU and FDA.
+                </p>
+                <div class="product-card-meta">4 sizes &middot; FDA &amp; EU compliant &middot; 60-day compostable</div>
+                <span class="product-card-cta">View full details &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Callout -->
+    <section class="products-develop" id="products-development">
+      <div class="container-xl px-4">
+        <div class="products-develop-panel">
+          <div class="products-develop-copy">
+            <div class="text-uppercase letter-spacing-lg text-gold mb-2 font-sans" style="font-size: 12px; font-weight: 500;">Coming Next</div>
+            <h2 class="font-serif text-dark-green fw-semibold mb-3" style="font-size: 32px; line-height: 1.25;">More materials, in development.</h2>
+            <p class="products-develop-text mb-0">
+              Our range is built to grow &mdash; cups, bowls and takeaway containers are next. Get in touch to discuss custom sizing or a new product for your operation.
+            </p>
+          </div>
+          <div class="products-develop-action">
+            <a href="contact.html" class="btn-premium btn-premium-primary" id="btn-development-contact">TALK TO US</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER START -->
+  <footer class="custom-footer">
+    <div class="container-xl footer-top-border">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="logo-container mb-3">
+            <div class="logo-circle" style="background:#0f1c16;">
+              <span>T</span>
+            </div>
+            <div class="logo-title text-white">THALIS Tablewares</div>
+          </div>
+          <p class="footer-text">
+            Biodegradable &amp; eco-friendly tableware, manufactured by JAS Green Tech Corporation in Kozhikode, Kerala.
+          </p>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-section-title">Company</div>
+          <div class="footer-links">
+            <a href="about.html" id="footer-nav-about">About Us</a>
+            <a href="products.html" id="footer-nav-products">Products</a>
+            <a href="blog.html" id="footer-nav-blog">Blog</a>
+            <a href="contact.html" id="footer-nav-contact">Contact</a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-section-title">Products</div>
+          <div class="footer-links">
+            <a href="product-plates.html" id="footer-prod-plates">Paddy Husk Plates</a>
+            <a href="product-cutlery.html" id="footer-prod-cutlery">Fork, Knife &amp; Spoon</a>
+            <a href="product-straws.html" id="footer-prod-straws">Rice Drinking Straws</a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="footer-section-title">Get In Touch</div>
+          <div class="footer-contact-info">
+            <div>JAS Green Tech Corporation<br>Road-C, SDF Bldg-1, KSIDC IGC<br>Kinalur, Kozhikode, Kerala 673612</div>
+            <a href="tel:+919072026666" id="footer-tel">+91 90720 26666</a>
+            <a href="mailto:sale@thalys.in" id="footer-email">sale@thalys.in</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-xl pt-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div class="footer-bottom">&copy; 2026 THALIS Tablewares. All rights reserved.</div>
+        <div class="footer-bottom letter-spacing-sm text-uppercase">BIODEGRADABLE &amp; ECO FRIENDLY &middot; SUSTAINABLE</div>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
